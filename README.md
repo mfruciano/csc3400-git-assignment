@@ -1,4 +1,5 @@
-"Changed read me title for the "teammate version"
+# Teammate Version of the Project / My Updated Software Engineering Project
+## A combined calculator project with improved features and usability
 
 Melanie Fruciano
 
