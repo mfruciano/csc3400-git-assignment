@@ -1,4 +1,4 @@
-"My Software Engineering Project"
+"Changed read me title for the "teammate version"
 
 Melanie Fruciano
 
